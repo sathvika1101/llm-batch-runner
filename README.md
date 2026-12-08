@@ -1,5 +1,4 @@
 # llm-batch-runner
-# llm-batch-runner
 
 ## What it does
 Reads product deals from `deals.csv`, asks a Claude model to write a deal
